@@ -1,7 +1,7 @@
 **[Home](https://github.com/PooyaEimandar/Wolf.Engine/wiki)**
 
 **Getting Started**
-* Prerequisites
+* [Prerequisites](https://github.com/PooyaEimandar/Wolf.Engine/wiki/Prerequisites)
 * Compiling and Building
 * Running "Hello World!"
 
