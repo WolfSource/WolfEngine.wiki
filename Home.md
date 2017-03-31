@@ -14,5 +14,15 @@ The Wolf is packaged as a set of libraries that correspond to the different func
 * wolf.plugins: contains Wolf plugins for other 3D software such as Autodesk® Maya®.
 * blackmagic.decklink: contains classes which are interface of [BlackMagic Decklink cards](https://www.blackmagicdesign.com/products/decklink) which is used for capture, playback and broadcasts.
 
+# Supported platforms
+Wolf had been tested on following the platforms:
+* Windows 10 native Win32 with DirectX 12 and DirectX 11 APIs (x86 and x64 architectures).
+* Windows 8.1/8 native Win32 with DircetX 11 API (x86 and x64 architectures).
+* Universal Windows Platform for both DirectX12 and DirectX 11 on PC, Tablets and Windows Phone devices(XBOX One is under testing). 
+* Nvidia Tegra Shield and any android device which support Android 6 or higher version.
+* Linux Ubuntu 16.04 with any GPU which supports Vulkan 1.0.
+* Mac PC with OSX which supports Metal API (OSX EL Captain or later).
+* IPhone and IPad devices with iOS which support Metal API.
+
 # Table Of Contents
  You can find topics in the sidebar on the right which will familiarize you with the basic workflow for creating your own projects with Wolf.
