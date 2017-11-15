@@ -7,6 +7,15 @@ The following mark used for showing status of each change in version of Wolf Eng
 * Bug Fixed will be shown with **`BF`** mark
 * Performance Improved will be shown with **`PI`** mark
 
+## **v.0.3.1.0**
+* **`BF`** Memory leaks for `SAFE_RELEASE` and `UNIQUE_RELEASE` fixed
+* **`NF`** `w_tab` has been added to GUI framework of DirectX 11.X
+* **`NF`** `w_gui` static class has been added for loading xml files which contain user interface controls
+* **`NF`** `w_game_time` class written in typescript and has been tested for `wolf.webGL`
+* **`NF`** Samples 01-widget and 02-gui from xml have been added to the following folder `~\Wolf.engine\samples\win\02-GUI`
+* **`NF`** Samples 01-shapes and 02-geometries have been added to the following folder `~\Wolf.engine\samples\win\03-Direct2D`
+* **`PI`** A photoshop template file for creating customized flat and rounded UI controls, has been added to `~\Wolf.Engine\engine\dependencies\PSDs\GUI\`. When you create your own customized theme, make sure replace it with the `~\Content\Textures\GUI\Controls.dds`.
+
 ## **v.0.2.0.0**
 * **`NF`** lightweight GUI framework added for DirectX 11.X.(includes label, button (with icon), radio_button, check_box, scroll_bar, combo_box, slider, list_box(with icon) and image
 * **`NF`** Integrated with Intel TBB build tbb44_20160526oss
