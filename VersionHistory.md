@@ -7,6 +7,19 @@ The following mark used for showing status of each change in version of Wolf Eng
 * Bug Fixed will be shown with **`BF`** mark
 * Performance Improved will be shown with **`PI`** mark
 
+## **v.0.4.2.0**
+* **`BF`** Addressing dependencies
+* **`BF`** Memory leaks of wolf::gui::w_label fixed
+* **`NF`** `w_line_shape` has been added to `GUI framework` of DirectX 11.X
+* **`NF`** `w_rounded_rectangle_shape` has been added to `GUI framework` of DirectX 11.X
+* **`NF`** `w_ellipse_shape` has been added to `GUI framework` of DirectX 11.X
+* **`NF`** `w_list_widget` has been added to `GUI framework` of DirectX 11.X with support of both `wolf::gui` and gdi controls
+* **`NF`** Reducing `texture` memory usage by 2 channel encoding
+* **`NF`** New Samples have been added: 
+* * `03-Direct2D\03_Animated_Geometries_DX11_X.Win32`
+* * `05-Buffers\01_Quad_DX11_X.Win32`
+* * `05-Buffers\02_Textured_Quad.DX11_X.Win32`
+ 
 ## **v.0.3.1.0**
 * **`BF`** Memory leaks for `SAFE_RELEASE` and `UNIQUE_RELEASE` fixed
 * **`NF`** `w_tab` has been added to GUI framework of DirectX 11.X
