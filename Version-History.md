@@ -1,5 +1,3 @@
-### VersionHistory
-
 ## Log of Wolf Engine's changes
 
 The following mark used for showing status of each change in version of Wolf Engine.
