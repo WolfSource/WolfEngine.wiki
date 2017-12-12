@@ -27,7 +27,7 @@
 **Todo List**
 * coming soon
 
-**[Version History](https://github.com/WolfSource/Wolf.Engine/wiki/VersionHistory)**
+**[Version History](https://github.com/WolfSource/Wolf.Engine/wiki/Version-History)**
 
 **Road Map**
 * coming soon
