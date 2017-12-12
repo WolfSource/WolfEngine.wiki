@@ -7,6 +7,11 @@ The following mark used for showing status of each change in version of Wolf Eng
 * Bug Fixed will be shown with **`BF`** mark
 * Performance Improved will be shown with **`PI`** mark
 
+## **v.0.5.0.0**
+* **`NF`** `Wolf.System` has been ported to Android NVidia Tegra Shield
+* **`NF`** `Wolf.System` has been ported to Windows Universal
+* **`BF`** Many bugs fixed
+
 ## **v.0.4.2.0**
 * **`BF`** Addressing dependencies
 * **`BF`** Memory leaks of wolf::gui::w_label fixed
@@ -19,7 +24,10 @@ The following mark used for showing status of each change in version of Wolf Eng
   * `03-Direct2D\03_Animated_Geometries_DX11_X.Win32`
   * `05-Buffers\01_Quad_DX11_X.Win32`
   * `05-Buffers\02_Textured_Quad.DX11_X.Win32`
- 
+* **`PI`** Drawing dynamic vertex buffers for gui
+* **`PI`** `wolf::graphics::w_mesh` is independent drawing class, which can use for drawing any geometry with any texture and effect               
+* **`PI`** `wolf::gui::w_image` renders itself using `w_texture_2d` class instead of direct2D image class
+
 ## **v.0.3.1.0**
 * **`BF`** Memory leaks for `SAFE_RELEASE` and `UNIQUE_RELEASE` fixed
 * **`NF`** `w_tab` has been added to GUI framework of DirectX 11.X
