@@ -29,9 +29,9 @@ Before start building Wolf.Engine, you need following prerequisites.
 
 * 7zip
   * Because all dependencies of Wolf compressed with 7z format, you have to setup 7zip.
-    * For Windows, you can download 7-Zip from [7-Zip](http://www.7-zip.org/download.html)
+    * For Windows, you can download 7-Zip from [Official site](http://www.7-zip.org/download.html)
     * For XCode, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
-    * For Linux, do execute following commands:
+    * For Linux, execute following commands:
       * `sudo apt-get update`
       * `sudo apt-get install p7zip-full`
  
