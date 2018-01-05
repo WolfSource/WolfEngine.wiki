@@ -1,6 +1,6 @@
 ## Source code
 Get the source code from repository, Wolf publishes source in two rolling branches:
-  * The [release branch](https://github.com/WolfSource/Wolf.Engine/releases) is extensively tested and makes a great starting point for learning how to use Wolf Engine or making your own real time application or games.
+  * The [release branches](https://github.com/WolfSource/Wolf.Engine/releases) is extensively tested and makes a great starting point for learning how to use Wolf Engine or making your own real time application or games.
   * The master branch which is the original source and may be buggy.`git clone https://github.com/WolfSource/Wolf.Engine`
   * I recommend [SmartGit](http://www.syntevo.com/smartgit/) as cross platform git client.
     * Note for **linux**, After download it, run following commands:
@@ -8,7 +8,9 @@ Get the source code from repository, Wolf publishes source in two rolling branch
       * `sudo chmod +x ./smartgit.sh`
       * enter your ubuntu password if asked 
       * in case you face with following error: **No java environment found (JRE 1.8 or higher required)**, do following steps:
-        * 1
-        * 2
+        * `sudo apt-get install openjdk-8-jre`
+        * `gedit ~/path-to-smartgit/bin/smartgit.vmoptions`
+        * add following text `jre="/usr/lib/jvm/java-8-openjdk-amd64/jre/"`
+        * now run smartgit `./smartgit.sh`
 
       
