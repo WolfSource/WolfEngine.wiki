@@ -8,10 +8,10 @@ Before start building Wolf.Engine, you need following prerequisites.
   * Following operating systems are supported
     * Microsoft Windows 8.1\10
     * Ubuntu 14.04\16.04 LTS
-    * Apple OS X EL Capitan or later version
+    * Apple OS X EL Capitan or later versions
 
 * ### IDE
-  * On **Windows**, You need to use [**Microsoft Visual Studio 2015 or later version**](https://www.visualstudio.com/downloads/).
+  * On **Windows**, You need to use [**Microsoft Visual Studio 2015 or later versions**](https://www.visualstudio.com/downloads/).
     * The following image shows Visual Studio Setup, first select **Desktop development with C++**, please note that Wolf build with vc14 (visual c++ 2015), so make sure include **Visual C++ 2015 update 3 package** from right menu. If you want to build Wolf for Universal Windows Platform, include **Universal Windows Platform development**.
       * ![Visual Studio Setup](https://www.visualstudio.com/wp-content/uploads/2017/02/Swimlane-4-Willow-Installer-Default-Size.png)
     * If you want to build Wolf for android, you need to download [**Nvidia Tegra Nsight for Visual Studio**](https://developer.nvidia.com/nvidia-nsight-tegra).
@@ -34,4 +34,17 @@ Before start building Wolf.Engine, you need following prerequisites.
     * For Linux, execute following commands:
       * `sudo apt-get update`
       * `sudo apt-get install p7zip-full`
- 
+
+* ### Vulkan SDK
+  * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
+  * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
+  * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework.
+
+* ### DirectX SDK
+  * Starting with Windows 8, the DirectX SDK is included as part of the Windows SDK, which will be install on your Windows OS by installing Visual Studio. Make sure update your graphics device
+
+* ### Graphics Driver
+  * Make sure, update your graphics driver to the latest version. Find your driver based on graphics card manufacturers
+    * [Intel Graphics Driver](https://www.intel.com/content/www/us/en/support/products/80939/graphics-drivers.html)
+    * [AMD Graphics Driver](http://support.amd.com/en-us/download)
+    * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
