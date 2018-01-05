@@ -37,6 +37,12 @@ Before start building Wolf.Engine, you need following prerequisites.
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
+    * On **Linux**, run following commands after downloading Vulkan SDK
+      * `cd ./Downloads`
+      * `sudo chmod +x ./vulkansdk-linux-x86_64-1.0.X.Y.run` (which X and Y are build numbers)
+      * enter password if asked
+      * run it `./vulkansdk-linux-x86_64-1.0.X.Y.run`
+
   * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
   * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework.
 
