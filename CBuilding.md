@@ -2,8 +2,11 @@
 Get the source code from repository, Wolf publishes source in two rolling branches:
   * The [release branches](https://github.com/WolfSource/Wolf.Engine/releases) is extensively tested and makes a great starting point for learning how to use Wolf Engine or making your own real time application or games.
   * The master branch which is the original source and may be buggy.`git clone https://github.com/WolfSource/Wolf.Engine`
-  * I recommend [SmartGit](http://www.syntevo.com/smartgit/) as cross platform git client. I  
+  * I recommend [SmartGit](http://www.syntevo.com/smartgit/) as cross platform git client.  
     * Note for **linux**, After download it, run following commands:
+      * first install git 
+        * `sudo apt-get update` 
+        * `sudo apt-get install git`
       * `cd ~/smartgit/bin/`
       * `sudo chmod +x ./smartgit.sh`
       * enter your ubuntu password if asked 
