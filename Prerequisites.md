@@ -16,7 +16,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * ![Visual Studio Setup](https://www.visualstudio.com/wp-content/uploads/2017/02/Swimlane-4-Willow-Installer-Default-Size.png)
     * If you want to build Wolf for android, you need to download [**Nvidia Tegra Nsight for Visual Studio**](https://developer.nvidia.com/nvidia-nsight-tegra).
 
-  * On **Linux**, A best choice is [**NetBeans**](https://netbeans.org/downloads/), select that one which includes C/C++, however you can build Wolf with your preferred IDE.  
+  * On **Linux**, my best choice for debugging is [**NetBeans**](https://netbeans.org/downloads/), make sure select C/C++ Netbeans tool, however you can build Wolf with make file or your preferred IDE.  
 
   * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms.
  
