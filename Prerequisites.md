@@ -11,7 +11,7 @@ Before start building Wolf.Engine, you need following prerequisites.
     * Apple OS X EL Capitan or later version
 
 * IDE
-  * On Windows, You need to use Microsoft Visual Studio 2015 or later version, [get it from here](https://www.visualstudio.com/downloads/), please note that Wolf build with vc14 (visual c++ 2015), so if you download Visual Studio 2017, make sure select visual c++ 2015 update 3 package. If you setup Nvidia Tegra Nsight for Visual Studio, you will be able to build Wolf for Android Platform, also for Universal Windows build, you need to setup latest Windows SDK on your target machine.   
+  * On Windows, You need to use Microsoft Visual Studio 2015 or later version, [get it from here](https://www.visualstudio.com/downloads/), please note that Wolf build with vc14 (visual c++ 2015), so if you download Visual Studio 2017, make sure include "visual c++ 2015 update 3 package" on Visual Studio setup. For Universal Windows build, you need to include latest Windows SDK and C++ for Universal Windows on Visual Studio setup. If you want to build Wolf for android, you need to download Nvidia Tegra Nsight for Visual Studio, [get it from here](https://developer.nvidia.com/nvidia-nsight-tegra).
 
   * On Linux, A best choice is NetBeans, however you can build Wolf with your preferred IDE.  
 
