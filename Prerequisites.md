@@ -59,11 +59,11 @@ Before start building Wolf.Engine, you need following prerequisites.
         * Create or modify file on following path `/etc/X11/xorg.conf`
         * Add following text to it
           * 
-           > `Section "Device"
-           >     Identifier  "Intel Graphics"
-           >     Driver      "intel"
-           >     Option      "DRI"    "3"
-           >  EndSection`  
+           >  `Section "Device"`
+           >  `   Identifier  "Intel Graphics"`
+           >  `   Driver      "intel"`
+           >  `   Option      "DRI"    "3"`
+           >  `EndSection`  
 
     * [AMD Graphics Driver](http://support.amd.com/en-us/download)
     * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
