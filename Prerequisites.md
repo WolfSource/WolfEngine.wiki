@@ -42,6 +42,9 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo chmod +x ./vulkansdk-linux-x86_64-1.0.X.Y.run` (which X and Y are build numbers)
       * enter password if asked
       * run it `./vulkansdk-linux-x86_64-1.0.X.Y.run`
+      * `sudo apt-get update`
+      * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
+      * `sudo apt-get install libxcb1-dev` for xcb header and libraries
 
   * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
   * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework.
@@ -52,5 +55,14 @@ Before start building Wolf.Engine, you need following prerequisites.
 * ### Graphics Driver
   * Make sure, update your graphics driver to the latest version. Find your driver based on graphics card manufacturers
     * [Intel Graphics Driver](https://www.intel.com/content/www/us/en/support/products/80939/graphics-drivers.html)
+      * on **Linux** , you need to enable DRI3
+        * Create or modify file on following path `/etc/X11/xorg.conf`
+        * Add following text to it
+          * `Section "Device"
+                Identifier  "Intel Graphics"
+                Driver      "intel"
+                Option      "DRI"    "3"
+            EndSection`  
+
     * [AMD Graphics Driver](http://support.amd.com/en-us/download)
     * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
