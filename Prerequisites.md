@@ -17,6 +17,12 @@ Before start building Wolf.Engine, you need following prerequisites.
     * If you want to build Wolf for android, you need to download [**Nvidia Tegra Nsight for Visual Studio**](https://developer.nvidia.com/nvidia-nsight-tegra).
 
   * On **Linux**, my best choice for debugging is [**NetBeans**](https://netbeans.org/downloads/), make sure select C/C++ Netbeans tool, however you can build Wolf with make file or your preferred IDE.  
+    * After you download netbeans-X.Y-cpp-linux-x64.sh (X and Y are major and minor version of netbeans, e.g. at the time of writing this Wiki, I used netbeans-8.2-cpp-linux-x64.sh and x64 means my ubuntu OS type is 64-bit), then do the following steps:
 
-  * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms.
+      * `cd "~/path-to-the-directory-of-downloaded-file"`
+      * `sudo chmod +x ./netbeans-8.2-cpp-linux-x64.sh`
+      * You might need to enter your password 
+      * run install with following command `./netbeans-8.2-cpp-linux-x64.sh`
+
+  * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
  
