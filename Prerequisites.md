@@ -1,6 +1,6 @@
 Before start building Wolf.Engine, you need following prerequisites.
 
-* A computer with at least one graphics card which supports shader model 5.0 
+* ## A computer with at least one graphics card which supports shader model 5.0 
   * Following graphics API(s) are supported
     * Vulkan 1.0
     * DirectX 11.x\12
@@ -10,7 +10,7 @@ Before start building Wolf.Engine, you need following prerequisites.
     * Ubuntu 14.04\16.04 LTS
     * Apple OS X EL Capitan or later version
 
-* IDE
+* ## IDE
   * On **Windows**, You need to use [**Microsoft Visual Studio 2015 or later version**](https://www.visualstudio.com/downloads/).
     * The following image shows Visual Studio Setup, first select **Desktop development with C++**, please note that Wolf build with vc14 (visual c++ 2015), so make sure include **Visual C++ 2015 update 3 package** from right menu. If you want to build Wolf for Universal Windows Platform, include **Universal Windows Platform development**.
       * ![Visual Studio Setup](https://www.visualstudio.com/wp-content/uploads/2017/02/Swimlane-4-Willow-Installer-Default-Size.png)
@@ -27,7 +27,7 @@ Before start building Wolf.Engine, you need following prerequisites.
 
   * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
 
-* 7zip
+* ## 7zip
   * Because all dependencies of Wolf compressed with 7z format, you have to setup 7zip.
     * For Windows, you can download 7-Zip from [Official site](http://www.7-zip.org/download.html)
     * For XCode, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
