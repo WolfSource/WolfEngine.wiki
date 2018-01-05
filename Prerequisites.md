@@ -26,4 +26,12 @@ Before start building Wolf.Engine, you need following prerequisites.
       * After installing completed, Open the netbeans.conf file located in the `netbeans/etc` directory in a text editor and make sure the value of `netbeans_jdkhome` is as following `netbeans_jdkhome="/{path-to-the-netbeans}/netbeans-8.2/bin/jre"`
 
   * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
+
+* 7zip
+  * Because all dependencies of Wolf compressed with 7z format, you have to setup 7zip.
+    * For Windows, you can download 7-Zip from [7-Zip](http://www.7-zip.org/download.html)
+    * For XCode, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
+    * For Linux, do execute following commands:
+      * `sudo apt-get update`
+      * `sudo apt-get install p7zip-full`
  
