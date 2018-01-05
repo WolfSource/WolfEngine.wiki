@@ -11,9 +11,12 @@ Before start building Wolf.Engine, you need following prerequisites.
     * Apple OS X EL Capitan or later version
 
 * IDE
-  * On Windows, You need to use Microsoft Visual Studio 2015 or later version, [get it from here](https://www.visualstudio.com/downloads/), please note that Wolf build with vc14 (visual c++ 2015), so if you download Visual Studio 2017, make sure include "visual c++ 2015 update 3 package" on Visual Studio setup. For Universal Windows build, you need to include latest Windows SDK and C++ for Universal Windows on Visual Studio setup. If you want to build Wolf for android, you need to download Nvidia Tegra Nsight for Visual Studio, [get it from here](https://developer.nvidia.com/nvidia-nsight-tegra).
+  * On **Windows**, You need to use [**Microsoft Visual Studio 2015 or later version**](https://www.visualstudio.com/downloads/).
+    * The following image shows Visual Studio Setup, first select **Desktop development with C++**, please note that Wolf build with vc14 (visual c++ 2015), so make sure include **Visual C++ 2015 update 3 package** from right menu. If you want to build Wolf for Universal Windows Platform, include **Universal Windows Platform development**.
+      * ![Visual Studio Setup](https://www.visualstudio.com/wp-content/uploads/2017/02/Swimlane-4-Willow-Installer-Default-Size.png)
+    * If you want to build Wolf for android, you need to download [**Nvidia Tegra Nsight for Visual Studio**](https://developer.nvidia.com/nvidia-nsight-tegra).
 
-  * On Linux, A best choice is NetBeans, [get it from here](https://netbeans.org/downloads/), select that one which includes C/C++, however you can build Wolf with your preferred IDE.  
+  * On **Linux**, A best choice is [**NetBeans**](https://netbeans.org/downloads/), select that one which includes C/C++, however you can build Wolf with your preferred IDE.  
 
-  * On Mac, You need to use XCode, [get it from here](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms.
+  * On **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms.
  
