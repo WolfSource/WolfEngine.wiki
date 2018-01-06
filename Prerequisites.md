@@ -29,14 +29,15 @@ Before start building Wolf.Engine, you need following prerequisites.
 
 * ### 7zip
   * Because all dependencies of Wolf compressed with 7z format, you have to setup 7zip.
-    * For Windows, you can download 7-Zip from [Official site](http://www.7-zip.org/download.html)
-    * For XCode, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
-    * For Linux, execute following commands:
+    * For **Windows**, you can download 7-Zip from [Official site](http://www.7-zip.org/download.html)
+    * For **Mac**, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
+    * For **Linux**, execute following commands:
       * `sudo apt-get update`
       * `sudo apt-get install p7zip-full`
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
+    * On **Windows**, just run .exe and follow setup instructions
     * On **Linux**, run following commands after downloading Vulkan SDK
       * `sudo apt-get update`
       * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
@@ -69,7 +70,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * In any case you faced with any error, make sure read [these information](https://vulkan.lunarg.com/doc/view/latest/linux/getting_started.html)
 
   * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
-  * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework.
+  * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework, also you can link to MoltenVK dylib by unpacking `/home/pooyaeimandar/github/WolfSource/Wolf.Engine/engine/dependencies/vulkan.7z` 
 
 * ### DirectX SDK
   * Starting with Windows 8, the DirectX SDK is included as part of the Windows SDK, which will be install on your Windows OS by installing Visual Studio. Make sure update your graphics device
