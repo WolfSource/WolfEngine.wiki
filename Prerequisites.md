@@ -50,7 +50,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * enter password if asked
       * run it `./vulkansdk-linux-x86_64-1.0.X.Y.run`
       * Now we need to build Vulkan SDK
-      * cd /path-to-the-Vulkan-SDK/
+      * `cd /path-to-the-Vulkan-SDK/`
       * `export VULKAN_SDK=/home/pooyaeimandar/VulkanSDK/1.0.X.Y/x86_64`
       * `export PATH=$VULKAN_SDK/bin:$PATH`
       * `export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH`
