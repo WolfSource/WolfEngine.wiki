@@ -66,7 +66,7 @@ Before start building Wolf.Engine, you need following prerequisites.
         * `sudo apt-get install libpng-dev`
         * `sudo chmod +x ./build_examples.sh`
         * `./build_examples.sh`
-        * to verify example, **run "~/VulkanSDK/1.0.X.Y/examples/build/cube"** and you must see a cube which is rotating and rendering by Vulkan
+        * to verify example, run "~/VulkanSDK/1.0.X.Y/examples/build/cube" and you must see a cube which is rotating and rendering by Vulkan
       * build vulkan samples
         * `sudo chmod +x ./build_samples.sh`
         * `./build_samples.sh`
