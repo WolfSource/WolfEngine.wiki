@@ -41,7 +41,8 @@ Before start building Wolf.Engine, you need following prerequisites.
     * On **Linux**, run following commands after downloading Vulkan SDK
       * `sudo apt-get update`
       * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
-      * `sudo apt-get install libxcb1-dev` for xcb header and libraries
+      * `sudo apt-get install libxcb1-dev` for xcb headers and libraries
+      * `sudo apt-get install libx11-dev` for X11 headers and libraries
       * We need git, python 2 in order to build Vulkan_SDK tools, You might setup git previously, on configuring smartgit, make sure you OS contains these packages by running following command
         * `sudo apt-get install git python `
       *  We need [cmake for linux](https://cmake.org/download/) to build Vulkan SDK samples and examples, you can set it up by running following command
