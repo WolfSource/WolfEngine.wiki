@@ -60,14 +60,15 @@ Before start building Wolf.Engine, you need following prerequisites.
       * make sure test environment variables by echo. e.g. `echo $VULKAN_SDK`
       * before start building, make sure that your PC is connected to the internet 
       * build vulkan tools
-        * sudo chmod +x ./build_tools.sh
-        * ./build_tools.sh
+        * `sudo chmod +x ./build_tools.sh`
+        * `./build_tools.sh`
       * build vulkan examples
-        * sudo chmod +x ./build_examples.sh
-        * ./build_examples.sh
+        * `sudo apt-get install libpng-dev`
+        * `sudo chmod +x ./build_examples.sh`
+        * `./build_examples.sh`
       * build vulkan samples
-        * sudo chmod +x ./build_samples.sh
-        * ./build_samples.sh
+        * `sudo chmod +x ./build_samples.sh`
+        * `./build_samples.sh`
       * In any case you faced with any error, make sure read [these information](https://vulkan.lunarg.com/doc/view/latest/linux/getting_started.html)
 
   * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
