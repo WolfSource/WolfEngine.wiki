@@ -30,6 +30,8 @@ Before start building Wolf.Engine, you need following prerequisites.
            >     sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-5.0 main"
            >     sudo apt-get update
            >     sudo apt-get install -y clang-5.0 
+           >     sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-5.0 100
+           >     sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-5.0 100
 
   * For **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
 
