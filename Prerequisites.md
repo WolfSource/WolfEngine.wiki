@@ -24,8 +24,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * You might need to enter your password 
       * run install with following command `./netbeans-8.2-cpp-linux-x64.sh`
       * After installing completed, Open the netbeans.conf file located in the `netbeans/etc` directory in a text editor and make sure the value of `netbeans_jdkhome` is as following `netbeans_jdkhome="/{path-to-the-netbeans}/netbeans-8.2/bin/jre"`
-      * Wolf build with **clang-lvvm** on linux, make sure add it to OS
-        * `sudo apt-get install clang`
+      * Wolf build with **clang-lvvm** on linux add it with following command `sudo apt-get install clang`, however you can switch netbeans c++ tool to g++ in order to build Wolf with gcc
 
   * For **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
 
