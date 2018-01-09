@@ -91,6 +91,10 @@ Before start building Wolf.Engine, you need following prerequisites.
   * If you need to build **wolf.media_core** you have to add ffmpeg package to your OS.
        >     sudo apt-get install ffmpeg
        >     ffmpeg -version  (this will outputs ffmpeg version)
+       >     sudo apt-get install libavcodec-dev
+       >     sudo apt-get install libavformat-dev
+       >     sudo apt-get install libswresample-dev
+       >     sudo apt-get install libavutil-dev
 
 * ### Graphics Driver
   * Make sure, update your graphics driver to the latest version. Find your driver based on graphics card manufacturers
