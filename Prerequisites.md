@@ -88,8 +88,7 @@ Before start building Wolf.Engine, you need following prerequisites.
   * Starting with Windows 8, the DirectX SDK is included as part of the Windows SDK, which will be install on your Windows OS by installing Visual Studio. Make sure update your graphics device
 
 * ### FFmpeg
-  * If you need to build **wolf.media_core** you need to add ffmpeg package to your OS.
-    * in order to add ffmpeg execute following commands
+  * If you need to build **wolf.media_core** you have to add ffmpeg package to your OS.
        >     sudo apt-get install ffmpeg
        >     ffmpeg -version  (this will outputs ffmpeg version)
 
