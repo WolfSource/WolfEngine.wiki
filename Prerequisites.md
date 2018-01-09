@@ -87,6 +87,12 @@ Before start building Wolf.Engine, you need following prerequisites.
 * ### DirectX SDK
   * Starting with Windows 8, the DirectX SDK is included as part of the Windows SDK, which will be install on your Windows OS by installing Visual Studio. Make sure update your graphics device
 
+* ### FFmpeg
+  * If you need to build **wolf.media_core** you need to add ffmpeg package to your OS.
+    * in order to add ffmpeg execute following commands
+       >     sudo apt-get install ffmpeg
+       >     ffmpeg -version  (this will outputs ffmpeg version)
+
 * ### Graphics Driver
   * Make sure, update your graphics driver to the latest version. Find your driver based on graphics card manufacturers
     * [Intel Graphics Driver](https://www.intel.com/content/www/us/en/support/products/80939/graphics-drivers.html)
@@ -98,13 +104,6 @@ Before start building Wolf.Engine, you need following prerequisites.
            >         Driver      "intel"
            >         Option      "DRI"    "3"
            >     EndSection  
-
-* ### FFmpeg
-  * If you need to build **wolf.media_core** you need to add ffmpeg package to your OS.
-    * in order to add ffmpeg execute following commands
-       >     sudo apt-get install ffmpeg
-       >     ffmpeg -version  (this will outputs ffmpeg version)
-       
-    * [AMD Graphics Driver](http://support.amd.com/en-us/download)
+   * [AMD Graphics Driver](http://support.amd.com/en-us/download)
       * For **Linux** read [AMDGPU-PRO Driver for Linux® – Release Notes](http://support.amd.com/en-us/kb-articles/Pages/AMD-Radeon-GPU-PRO-Linux-Beta-Driver%E2%80%93Release-Notes.aspx) 
-    * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
+   * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
