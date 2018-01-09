@@ -99,6 +99,12 @@ Before start building Wolf.Engine, you need following prerequisites.
            >         Option      "DRI"    "3"
            >     EndSection  
 
+* ### FFmpeg
+  * If you need to build **wolf.media_core** you need to add ffmpeg package to your OS.
+    * in order to add ffmpeg execute following commands
+       >     sudo apt-get install ffmpeg
+       >     ffmpeg -version  (this will outputs ffmpeg version)
+       
     * [AMD Graphics Driver](http://support.amd.com/en-us/download)
       * For **Linux** read [AMDGPU-PRO Driver for Linux® – Release Notes](http://support.amd.com/en-us/kb-articles/Pages/AMD-Radeon-GPU-PRO-Linux-Beta-Driver%E2%80%93Release-Notes.aspx) 
     * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
