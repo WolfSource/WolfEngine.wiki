@@ -45,7 +45,21 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo apt-get install p7zip-full`
 
 * ### Python
-  * If you would like to use PyWolf, which is a python wrapper for Wolf, make sure setup [Python 2.7.14-x64](https://www.python.org/downloads/release/python-2714/) for your target OS.
+  * If you would like to use PyWolf, which is a python wrapper for Wolf, make sure setup [Python 2.7.14-x64](https://www.python.org/downloads/release/python-2714/) for your target OS. 
+    * Python for [**Windows**](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)
+    * Python for [**Mac**](https://www.python.org/ftp/python/2.7.14/python-2.7.14-macosx10.6.pkg)
+    * Python for Linux, run following commands
+      * `sudo apt-get update`
+      * `sudo apt-get install build-essential checkinstall`
+      * `sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
+      * `cd /usr/src`
+      * `sudo wget https://www.python.org/ftp/python/2.7.14/Python-2.7.14.tgz`
+      * `sudo tar xzf Python-2.7.14.tgz`
+      * `cd Python-2.7.14`
+      * `sudo ./configure`
+      * `sudo make altinstall`
+      * `python2.7 -V` should outputs **Python 2.7.14**
+
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
