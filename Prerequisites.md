@@ -12,7 +12,7 @@ Before start building Wolf.Engine, you need following prerequisites.
 
 * ### IDE
   * For **Windows**, You need to use [**Microsoft Visual Studio 2015 or later versions**](https://www.visualstudio.com/downloads/).
-    * The following image shows Visual Studio Setup, first select **Desktop development with C++**, please note that Wolf build with vc14 (visual c++ 2015), so make sure include **Visual C++ 2015 update 3 package** from right menu. If you want to build Wolf for Universal Windows Platform, include **Universal Windows Platform development**.
+    * The following image shows Visual Studio Setup, first select **Desktop development with C++**, please note that Wolf build with vc14.1 (visual c++ 2017). If you want to build Wolf for Universal Windows Platform, include **Universal Windows Platform development**.
       * ![Visual Studio Setup](https://www.visualstudio.com/wp-content/uploads/2017/02/Swimlane-4-Willow-Installer-Default-Size.png)
     * If you want to build Wolf for android, you need to download [**Nvidia Tegra Nsight for Visual Studio**](https://developer.nvidia.com/nvidia-nsight-tegra).
 
@@ -59,7 +59,8 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo ./configure`
       * `sudo make altinstall`
       * `python2.7 -V` should outputs **Python 2.7.14**
-
+  * Some examples, used PySide, make sure add this package via pip
+      * `./pip install pyside` 
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
