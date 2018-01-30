@@ -45,7 +45,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo apt-get install p7zip-full`
 
 * ### Python
-  * If you would like to use PyWolf, which is a python wrapper for Wolf, make sure setup [Python 2.7.14-x64](https://www.python.org/downloads/release/python-2714/) for your target OS. 
+  * If you would like to use PyWolf, which is a python binding for Wolf, make sure setup [Python 2.7.14-x64](https://www.python.org/downloads/release/python-2714/) for your target OS. 
     * Python for [**Windows**](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)
     * Python for [**Mac**](https://www.python.org/ftp/python/2.7.14/python-2.7.14-macosx10.6.pkg)
     * Python for Linux, run following commands
