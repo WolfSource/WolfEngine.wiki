@@ -37,7 +37,7 @@ Before start building Wolf.Engine, you need following prerequisites.
   * For **Mac**, You need to use [**XCode**](https://developer.apple.com/xcode/), then you can build Wolf for OSX and iOS platforms using Wolf's project files.  
 
 * ### 7zip
-  * Because all dependencies of Wolf compressed with 7z format, you have to setup 7zip.
+  * Some files compressed with 7z format, it is recommended to setup 7zip.
     * For **Windows**, you can download 7-Zip from [Official site](http://www.7-zip.org/download.html)
     * For **Mac**, I recommended [Keka, the macOS file archiver](http://www.kekaosx.com/en/)
     * For **Linux**, execute following commands:
