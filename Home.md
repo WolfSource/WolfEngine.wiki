@@ -7,12 +7,11 @@ The project provides the header files which interface with Wolf.Engine. These he
 
 ### Libraries 
 The Wolf is packaged as a set of libraries that correspond to the different functional areas of Wolf. These libraries are the following: 
-* wolf.system: contains fundamental classes.
-* wolf.render: contains classes for performing rendering functions and drawing GUI controls. These classes operate based on target OS, for example DirectX API used on Microsoft's platforms, Khronos Vulkan used on Linux/Android and Apple Metal used on Apple's platforms. 
-* wolf.ffmpeg: contains classes for record, convert and stream audio and video.
-* wolf.content_pipeline: contains classes for building Wolf's assets from 3D standard formats such as Khronos Collada
-* wolf.plugins: contains Wolf plugins for other 3D software such as Autodesk® 3DsMax®.
-* blackmagic.decklink: contains classes which are interface of [BlackMagic Decklink cards](https://www.blackmagicdesign.com/products/decklink) which is used for capture, playback and broadcasts.
+* **wolf.system**: contains fundamental classes.
+* **wolf.render**: contains classes for performing rendering functions and drawing GUI controls. These classes operate based on target OS, for example DirectX API used on Microsoft's platforms, Khronos Vulkan used on Linux/Android and Apple Metal used on Apple's platforms. 
+* **wolf.media_core**: contains classes for record, convert and stream audio and video and communicate with  [BlackMagic Decklink cards](https://www.blackmagicdesign.com/products/decklink) which is used for capture, playback and broadcasts 
+* **wolf.content_pipeline**: contains classes for building Wolf's assets from 3D standard formats such as Khronos Collada
+* **plugins**: contains Wolf plugins for other 3D software such as Autodesk® 3DsMax®.
 
 # Supported platforms
 Wolf had been tested on following the platforms:
