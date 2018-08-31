@@ -6,8 +6,8 @@ Before start building Wolf.Engine, you need following prerequisites.
     * DirectX 11.x\12
     * Metal
   * Following operating systems are supported
-    * Microsoft Windows 8.1\10
-    * Ubuntu 14.04\16.04 LTS
+    * Microsoft Windows 8.0 or later versions
+    * Ubuntu 14.04 or later versions
     * Apple OS X EL Capitan or later versions
 
 * ### IDE
@@ -23,8 +23,8 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo chmod +x ./netbeans-8.2-cpp-linux-x64.sh`
       * You might need to enter your password 
       * run install with following command `./netbeans-8.2-cpp-linux-x64.sh`
-      * After installing completed, Open the netbeans.conf file located in the `netbeans/etc` directory in a text editor and make sure the value of `netbeans_jdkhome` is as following `netbeans_jdkhome="/{path-to-the-netbeans}/netbeans-8.2/bin/jre"`
-      * Wolf build with **clang 5** on linux.
+      * After installing completed, Open the netbeans.conf file located in the `netbeans/etc` directory via a text editor and make sure the value of `netbeans_jdkhome` is as following `netbeans_jdkhome="/{path-to-the-netbeans}/netbeans-8.2/bin/jre"`
+      * Wolf build with **clang 5** or later versions on linux.
           * Add it with following commands for ubuntu 16.04
            >     wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | sudo apt-key add -
            >     sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-5.0 main"
