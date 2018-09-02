@@ -65,8 +65,8 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo make altinstall`
       * `python2.7 -V` should outputs **Python 2.7.14**
   * Some examples, used PySide, make sure add this package via pip
-      * setup pip by running following command `sudo apt-get install python-pip`
-      * `./pip install pyside` or set pip for default system python via `
+      * `sudo apt-get install python-pip`
+      * `./pip install pyside`
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
