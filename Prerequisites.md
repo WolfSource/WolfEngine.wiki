@@ -7,7 +7,7 @@ Before start building Wolf.Engine, you need following prerequisites.
     * Metal
   * Following operating systems are supported
     * Microsoft Windows 8.0 or later versions
-    * Ubuntu 14.04 or later versions
+    * Ubuntu 16.04 or later versions
     * Apple OS X EL Capitan or later versions
 
 * ### IDE
@@ -46,6 +46,13 @@ Before start building Wolf.Engine, you need following prerequisites.
     * For **Linux**, execute following commands:
       * `sudo apt-get update`
       * `sudo apt-get install p7zip-full`
+
+
+* ### CMake
+    * For **[Windows & Mac](https://cmake.org/download/)**
+    * For **Linux**, execute following commands:
+      * `sudo apt-get update`
+      * `sudo apt-get install cmake`
 
 * ### Python
   * Python helps you set up Wolf easily, however if you would like to use pyWolf, which is a python binding for Wolf, you need to setup up [Python 2.7.14-x64](https://www.python.org/downloads/release/python-2714/) for your target OS. 
@@ -106,7 +113,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * In any case you faced with any error, make sure read [these information](https://vulkan.lunarg.com/doc/view/latest/linux/getting_started.html)
 
   * **Android**, Vulkan supported on Android 6 (Marshmallow) and later versions. [The Android SDK is available via android.com](https://developer.android.com/ndk/guides/graphics/index.html)
-  * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework, also you can link to MoltenVK dylib by unpacking `/home/pooyaeimandar/github/WolfSource/Wolf.Engine/engine/dependencies/vulkan.7z` 
+  * **OSX/iOS**, Unfortunately Vulkan not supported by Apple, Wolf used [**MoltenVK**](https://moltengl.com/moltenvk/) as an implementation of Vulkan which runs on Apple's [**Metal**](https://developer.apple.com/metal/) graphics framework. 
 
 * ### DirectX SDK
   * Starting with Windows 8, the DirectX SDK is included as part of the Windows SDK, which will be install on your Windows OS by installing Visual Studio. Make sure update your graphics device
