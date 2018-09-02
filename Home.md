@@ -19,7 +19,7 @@ Wolf had been tested on following the platforms:
 * Windows 8.1/8 native Win32 with DircetX 11 API (x86 and x64 architectures).
 * Universal Windows Platform for both DirectX12 and DirectX 11 on PC, Tablets and Windows Phone devices(XBOX One is under testing). 
 * Nvidia Tegra Shield and any android device which support Android 6 or higher version.
-* Linux Ubuntu 16.04 with any GPU which supports Vulkan 1.0.
+* Linux with any GPU which supports Vulkan 1.0.
 * Mac PC with OSX which supports Metal API (OSX EL Captain or later).
 * IPhone and IPad devices with iOS which support Metal API.
 
