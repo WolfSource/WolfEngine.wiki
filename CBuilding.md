@@ -16,4 +16,4 @@ Get the source code from repository, Wolf publishes source in two rolling branch
         * add following text `jre="/usr/lib/jvm/java-8-openjdk-amd64/jre/"`
         * now run smartgit `./smartgit.sh`
 
-Now, you have the source code of Wolf, then run **setup.py** from root of Wolf.Engine folder, this script will unpack all dependencies and make them ready to use.
+Now, you have the source code of Wolf, then run **install.sh** (for linux and Mac) or **install.cmd** (for Windows) from root folder, this script will unpack all dependencies and build the project.
