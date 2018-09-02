@@ -52,6 +52,8 @@ Before start building Wolf.Engine, you need following prerequisites.
     * Python for [**Windows**](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)
     * Python for [**Mac**](https://www.python.org/ftp/python/2.7.14/python-2.7.14-macosx10.6.pkg)
     * Python for Linux, run following commands
+      * `python2.7 -V` should outputs **Python 2.7.X**
+      * If python 2.7 not found then set it up via following commands: 
       * `sudo apt-get update`
       * `sudo apt-get install build-essential checkinstall`
       * `sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
@@ -63,7 +65,8 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo make altinstall`
       * `python2.7 -V` should outputs **Python 2.7.14**
   * Some examples, used PySide, make sure add this package via pip
-      * `./pip install pyside` 
+      * setup pip if not installed, then run `sudo apt-get install python-pip`
+      * `./pip install pyside` or set pip for default system python via `
 
 * ### Vulkan SDK
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
