@@ -79,7 +79,7 @@ Before start building Wolf.Engine, you need following prerequisites.
   * **Windows/Linux**, setup the latest SDK from [LunarG](https://vulkan.lunarg.com/sdk/home)
     * For **Windows**, just run .exe and follow setup instructions
     * For **Linux**, run following commands after downloading Vulkan SDK
-      * `sudo apt-get install mesa-utils` optional - openGL utilities
+      * `sudo apt-get install mesa-utils` openGL utilities
       * `sudo add-apt-repository ppa:oibaf/graphics-drivers` update openGL drivers
       * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
       * `sudo apt-get install libxcb1-dev` for xcb headers and libraries
