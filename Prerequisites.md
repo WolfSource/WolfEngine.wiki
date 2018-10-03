@@ -86,6 +86,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo apt-get install libx11-dev` for X11 headers and libraries
       * `sudo apt-get update`
       * `sudo apt-get upgrade`
+      * `glxinfo | grep "OpenGL version"` this command will show version of openGL
       * We need git, python 2 in order to build Vulkan_SDK tools, We need to make sure the OS contains these packages by running following command
         * `sudo apt-get install git python `
       *  We need [cmake for linux](https://cmake.org/download/) to build Vulkan SDK samples and examples, you can set it up by running following command
