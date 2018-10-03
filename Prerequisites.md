@@ -140,5 +140,5 @@ Before start building Wolf.Engine, you need following prerequisites.
            >         Option      "DRI"    "3"
            >     EndSection  
    * [AMD Graphics Driver](http://support.amd.com/en-us/download)
-      * For **Linux** read [AMDGPU-PRO Driver for Linux®](https://www.amd.com/en/support) 
+      * For **Linux** download driver from [AMDGPU-PRO Driver for Linux®](https://www.amd.com/en/support) and [follow install instruction](https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Install.aspx)
    * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
