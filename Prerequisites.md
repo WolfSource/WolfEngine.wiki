@@ -82,8 +82,8 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo apt-get install mesa-utils` openGL utilities
       * `sudo add-apt-repository ppa:oibaf/graphics-drivers` update openGL drivers
       * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
-      * `sudo apt-get install libxcb1-dev` for xcb headers and libraries
-      * `sudo apt-get install libx11-dev` for X11 headers and libraries
+      * `sudo apt-get install libxcb1-dev libx11-dev libxrandr-dev libwayland-dev
+ ` for xcb, X11, xranddr wayland  headers and libraries
       * `sudo apt-get update`
       * `sudo apt-get upgrade`
       * `glxinfo | grep "OpenGL version"` this command will show version of openGL
