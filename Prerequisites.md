@@ -84,13 +84,12 @@ Before start building Wolf.Engine, you need following prerequisites.
       * `sudo apt-get install vulkan-utils mesa-vulkan-drivers` vulkan utilities
       * `sudo apt-get install libxcb1-dev libx11-dev libxrandr-dev libwayland-dev
  ` for xcb, X11, xranddr wayland  headers and libraries
-      * `sudo apt-get update`
-      * `sudo apt-get upgrade`
+      * We need git, python 2 in order to build Vulkan_SDK tools also We need [cmake for linux](https://cmake.org/download/) to build Vulkan SDK samples and examples, you can set it up by running following command
+        * `sudo apt-get install git python cmake `
+      * Before continue make sure all packages are up to date
+        * `sudo apt-get update`
+        * `sudo apt-get upgrade`
       * `glxinfo | grep "OpenGL version"` this command will show version of openGL
-      * We need git, python 2 in order to build Vulkan_SDK tools, We need to make sure the OS contains these packages by running following command
-        * `sudo apt-get install git python `
-      *  We need [cmake for linux](https://cmake.org/download/) to build Vulkan SDK samples and examples, you can set it up by running following command
-         * `sudo apt-get install cmake`
       * Now it's time to setup Vulkan SDK. `cd ./Directory-Of-Downloaded-Vulkan-SDK`
       * `sudo chmod +x ./vulkansdk-linux-x86_64-1.0.X.Y.run` (which X and Y are build numbers)
       * enter password if asked
