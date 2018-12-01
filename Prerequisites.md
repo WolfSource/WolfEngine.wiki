@@ -89,7 +89,7 @@ Before start building Wolf.Engine, you need following prerequisites.
       * Before continue make sure all packages are up to date
         * `sudo apt-get update`
         * `sudo apt-get upgrade`
-      * `glxinfo | grep "OpenGL version"` this command will show version of openGL
+      * `glxinfo | grep OpenGL` this command will show version of openGL
       * Now it's time to setup Vulkan SDK. `cd ./Directory-Of-Downloaded-Vulkan-SDK`
       * `sudo chmod +x ./vulkansdk-linux-x86_64-1.0.X.Y.run` (which X and Y are build numbers)
       * enter password if asked
