@@ -140,4 +140,12 @@ Before start building Wolf.Engine, you need following prerequisites.
            >     EndSection  
    * [AMD Graphics Driver](http://support.amd.com/en-us/download)
       * For **Linux** download driver from [AMDGPU-PRO Driver for Linux®](https://www.amd.com/en/support) and [follow install instruction](https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Install.aspx)
+        * Create or modify file on following path `/etc/X11/xorg.conf`
+        * Add following text to it
+           >     Section "Device"
+           >         Identifier  "AMDGPU"
+           >         Driver      "amdgpu"
+           >         Option "AccelMethod" "glamor"
+           >         Option      "DRI"    "3"
+           >     EndSection  
    * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
