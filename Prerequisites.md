@@ -148,5 +148,5 @@ Before start building Wolf.Engine, you need following prerequisites.
            >         Option "AccelMethod" "glamor"
            >         Option      "DRI"    "3"
            >     EndSection  
-        * When you face black screen, make sure update grub with "quiet splash radeon.modeset=1"
+        * When you face black screen, make sure update grub with "`quiet splash radeon.modeset=1`"
    * [Nvidia Graphics Driver](http://www.nvidia.com/Download/index.aspx)
